@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TOI Clone</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Top bar */
+.top-bar {
+    background: #f2f2f2;
+    font-size: 13px;
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 20px;
+    align-items: center;
+}
+
+.top-left span {
+    margin-right: 15px;
+    color: #555;
+}
+
+.top-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn {
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-red {
+    background: red;
+    color: white;
+}
+
+.btn-outline {
+    border: 1px solid red;
+    color: red;
+    background: white;
+}
+
+/* Logo */
+.logo {
+    text-align: center;
+    padding: 10px 0;
+}
+
+.logo h1 {
+    font-family: "Times New Roman", serif;
+    font-size: 40px;
+    letter-spacing: 2px;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    border-top: 1px solid #ddd;
+    border-bottom: 2px solid #000;
+    gap: 15px;
+    overflow-x: auto;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+}
+
+/* .navbar a:hover {
+    color: red;
+} */
+
+/* Sub menu */
+.submenu {
+    display: flex;
+    gap: 20px;
+    padding: 8px 20px;
+    font-size: 13px;
+    border-bottom: 1px solid #ddd;
+    overflow-x: auto;
+}
+
+.submenu a {
+    text-decoration: none;
+    color: #555;
+}
+
+.submenu a:first-child {
+    color: red;
+    font-weight: bold;
+}
+
+/* Right icons */
+.right-icons {
+    margin-left: auto;
+    display: flex;
+    gap: 10px;
+}
+
+.icon {
+    border: 1px solid #ccc;
+    padding: 5px 8px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Left sidebar */
+.sidebar {
+    width: 25%;
+}
+
+.sidebar h4 {
+    color: red;
+    margin-bottom: 5px;
+}
+
+.sidebar p {
+    font-size: 14px;
+    color: #333;
+}
+
+.sidebar img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* Main content */
+.main {
+    width: 75%;
+}
+
+/* Headline */
+.main h1 {
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+/* Big image */
+.main img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* News cards */
+.card {
+    display: flex;
+    justify-content: space-between;
+    background: white;
+    padding: 10px;
+    margin-top: 15px;
+    border-radius: 10px;
+}
+
+.card img {
+    width: 120px;
+    border-radius: 10px;
+}
+
+.card-text {
+    width: 70%;
+}
+
+.card-text h3 {
+    margin: 0;
+    font-size: 16px;
+}
+
+.card-text p {
+    font-size: 13px;
+    color: gray;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Top Bar -->
+<div class="top-bar">
+    <div class="top-left">
+        <span>Edition IN</span>
+        <span>English</span>
+        <span>Thu, Mar 19, 2026 | Updated 10:32AM IST</span>
+        <span>📍 Delhi 23.4°C</span>
+    </div>
+
+    <!-- <div class="top-right">
+        <button class="btn btn-outline">Read ePaper</button>
+        <button class="btn btn-red">Subscribe To TOI+</button>
+        <span>Sign In</span>
+    </div> -->
+</div>
+
+<!-- Logo -->
+<div class="logo">
+    <h1>THE TIMES OF INDIA</h1>
+</div>
+
+<!-- Navbar -->
+<div class="navbar">
+    <a href="#"><strong>TOI+</strong></a>
+    <a href="#">TOI Games</a>
+    <a href="#">Videos</a>
+    <a href="#">City</a>
+    <a href="#">India</a>
+    <a href="#">World</a>
+    <a href="#">Business</a>
+    <a href="#">Tech</a>
+    <a href="#">Cricket</a>
+    <a href="#">Sports</a>
+    <a href="#">Entertainment</a>
+    <a href="#">Astro</a>
+    <a href="#">TV</a>
+    <a href="#">Education</a>
+
+    <div class="right-icons">
+        <div class="icon"> Live</div>
+        <div class="icon">Search</div>
+        <div class="icon">Menu</div>
+    </div>
+</div>
+
+<!-- Submenu -->
+<div class="submenu">
+    <a href="#">In The News</a>
+    <a href="#">IPL 2026 Schedule</a>
+    <a href="#">Israel Iran War News</a>
+    <a href="#">Ecopreneur Awards 2026</a>
+    <a href="#">Parentology</a>
+    <a href="#">Elections 2026</a>
+    <a href="#">TOISA 2025</a>
+    <a href="#">TOI Homes</a>
+</div>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <img src="https://images.unsplash.com/photo-1581090700227-1e8a9f1f1f64" alt="">
+        <h4>IPL Top Stories</h4>
+        <p>Rishabh Pant returns to IPL grind, chasing another India comeback</p>
+
+        <h4>Tech News</h4>
+        <p>Meta shuts down Horizon Worlds after years of development</p>
+
+        <h4>Spotlight</h4>
+        <p>India’s Biggest Night In Sports Is Here - TOISA 2025</p>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+        <h1>
+            Key energy hubs hit in Middle East; Saudi reserves right to take military action
+        </h1>
+
+        <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231" alt="">
+
+        <!-- News Card 1 -->
+        <div class="card">
+            <div class="card-text">
+                <h3>Stock market crash: Sensex plunges over 1,600 points</h3>
+                <p>Higher crude oil prices and global tensions impact investors...</p>
+            </div>
+            <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3" alt="">
+        </div>
+
+        <!-- News Card 2 -->
+        <div class="card">
+            <div class="card-text">
+                <h3>Planning to change religion? New law introduced</h3>
+                <p>Government proposes new 60-day notice rule...</p>
+            </div>
+            <img src="https://images.unsplash.com/photo-1519741497674-611481863552" alt="">
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
